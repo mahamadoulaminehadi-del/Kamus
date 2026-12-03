@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "m_001",
+    "mot": "a",
+    "articles": [
+      {
+        "phonetique": "á",
+        "categorie": "exclamation",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "En tout cas.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      },
+      {
+        "phonetique": "à",
+        "categorie": "préposition",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "À, au (facultatif).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "a makaranta ya mance littafin nasa",
+                "francais": "il a oublié son livre à l'école"
+              },
+              {
+                "hausa": "a zamne na tarda shi",
+                "francais": "je l'ai trouvé assis"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_002",
+    "mot": "abada",
+    "articles": [
+      {
+        "phonetique": "ábàdáá",
+        "categorie": "nom / interjection féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Jamais.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "har abada",
+                "francais": "à jamais"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_003",
+    "mot": "abaici",
+    "articles": [
+      {
+        "phonetique": "àbáící",
+        "categorie": "nom féminin",
+        "variantes": [
+          "betau"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Fille posthume.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_004",
+    "mot": "abara",
+    "articles": [
+      {
+        "phonetique": "àbáràà",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Enfant né au moment d'une épidémie, et qui a survécu suite au décès de ses frères ou sœurs, ou de ses parents.",
+            "synonymes": [
+              "araga (Ad.)"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      },
+      {
+        "phonetique": "ábáráá",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": "ornithologie",
+            "registre": "courant",
+            "definition": "Pigeon (= tantabara).",
+            "synonymes": [
+              "tantabara"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "tantabara"
+            ],
+            "exemples": []
+          },
+          {
+            "domaine": "",
+            "registre": "courant",
+            "definition": "Sorte de pirogue.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_005",
+    "mot": "abarba",
+    "articles": [
+      {
+        "phonetique": "àbàrbá",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Ananas.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_006",
+    "mot": "abduga",
+    "articles": [
+      {
+        "phonetique": "ábdùgáá",
+        "categorie": "nom féminin",
+        "variantes": [
+          "auduga"
+        ],
+        "sens": [
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Coton ; Gossypium herbaceum (= kaɗà).",
+            "synonymes": [
+              "kaɗà"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "kaɗà"
+            ],
+            "exemples": []
+          },
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Herbacée ; Ipomea aitoni (Ipomea dichroa).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abdugar barewa",
+                "francais": "herbacée ; Ipomea aitoni (Ipomea dichroa)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_007",
+    "mot": "abinci",
+    "articles": [
+      {
+        "phonetique": "àbíncí",
+        "categorie": "nom masculin",
+        "etymologie": [
+          "abu na ci (chose à manger)"
+        ],
+        "variantes": [
+          "abunci"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Aliment ; nourriture ; vivres.",
+            "synonymes": [
+              "kalaci",
+              "cimaka"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_008",
+    "mot": "abkawa",
+    "articles": [
+      {
+        "phonetique": "ábkààwáá",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d7": "abkuwa",
+          "reit_2": "a'abkawa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Tomber dans un puits, un trou ; s'effondrer, s'écrouler du côté intérieur (mur, puits).",
+            "synonymes": [
+              "faɗawa"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "profusatif",
+            "definition": "Réaliser beaucoup.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ta abka gishiri ga miyar",
+                "francais": "elle a mis du sel plus qu'il n'en faut"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_009",
+    "mot": "aboki",
+    "articles": [
+      {
+        "phonetique": "àbóókíí",
+        "categorie": "nom masculin",
+        "feminin": "abokiya",
+        "pluriel": [
+          "abokai",
+          "abukkai"
+        ],
+        "variantes": [
+          "abukkiya (f.)",
+          "abukkai (pl.)"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Camarade.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_010",
+    "mot": "abu",
+    "articles": [
+      {
+        "phonetique": "àbù",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "abubuwa",
+          "ababe",
+          "abubba"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Chose.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": "zoologie",
+            "registre": "courant",
+            "definition": "Serpent (= maciji).",
+            "synonymes": [
+              "maciji"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "maciji"
+            ],
+            "exemples": [
+              {
+                "hausa": "abun ƙasa",
+                "francais": "serpent"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Chose étonnante.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abun al'ajabi",
+                "francais": "chose étonnante"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Chose à médire (= abun kumya), quelque chose qui fait honte.",
+            "synonymes": [
+              "abun kumya"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "abun kumya"
+            ],
+            "exemples": [
+              {
+                "hausa": "abun faɗi",
+                "francais": "chose à médire, quelque chose qui fait honte"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Quelque chose qu'on a envie de manger (qu'on a duré sans en manger).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abun marmari",
+                "francais": "quelque chose qu'on a envie de manger"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Quelque chose qu'on cherche à cacher.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abun muƙù-muƙu",
+                "francais": "quelque chose qu'on cherche à cacher"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Quelque chose qui urge.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abun gaugawa",
+                "francais": "quelque chose qui urge"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Quelque chose à éviter.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abun gudu",
+                "francais": "quelque chose à éviter"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_011",
+    "mot": "adadi",
+    "articles": [
+      {
+        "phonetique": "ádàdí",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Nombre.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "marar adadi",
+                "francais": "innombrable"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_012",
+    "mot": "adaka",
+    "articles": [
+      {
+        "phonetique": "àdákàà",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "adakoki"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Cantine ; grosse malle.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_013",
+    "mot": "adalci",
+    "articles": [
+      {
+        "phonetique": "áádálcìì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Honnêteté ; intégrité ; esprit de justice ; attitude humaniste.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "mutun ne mai adalci",
+                "francais": "c'est un homme intègre"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_014",
+    "mot": "adali",
+    "articles": [
+      {
+        "phonetique": "áádàlíí",
+        "categorie": "nom / adjectif",
+        "feminin": "adala",
+        "pluriel": [
+          "adalai"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Honnête ; intègre ; juste.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Humaniste.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_015",
+    "mot": "adanawa",
+    "articles": [
+      {
+        "phonetique": "áádànááwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "adanewa",
+          "d6": "adanowa",
+          "d7": "adanuwa",
+          "reit_2": "a'adanawa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Garder soigneusement ; conserver.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "an yi musu gargaɗin su adana hatsinsu",
+                "francais": "on leur a conseillé de bien conserver leur mil"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_016",
+    "mot": "adano",
+    "articles": [
+      {
+        "phonetique": "áádánóó",
+        "categorie": "nom verbal masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Conservation (produit).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Protection, gardiennage.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "adanon yara (= tsaron yara)",
+                "francais": "gardiennage d'enfants"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_017",
+    "mot": "adawa",
+    "articles": [
+      {
+        "phonetique": "àdááwàà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Inimitié ; concurrence ; antagonisme.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Concurrent, ennemi ; antagonique.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "abokin adawa",
+                "francais": "concurrent, ennemi ; antagonique"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_018",
+    "mot": "adda",
+    "articles": [
+      {
+        "phonetique": "áddáá",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "adduna"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Coupe-coupe ; machette.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_019",
+    "mot": "addini",
+    "articles": [
+      {
+        "phonetique": "àddíínìì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Religion (= adini).",
+            "synonymes": [
+              "adini"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "adini"
+            ],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_020",
+    "mot": "ado",
+    "articles": [
+      {
+        "phonetique": "ádóó",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Décoration.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ta sa ma ɗakinta ado",
+                "francais": "elle a décoré sa chambre"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Art.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "rubutu ne mai ado",
+                "francais": "c'est de la véritable calligraphie"
+              },
+              {
+                "hausa": "sassaƙar ado ya ma kujerar",
+                "francais": "il a mis de l'art à fabriquer le tabouret"
+              }
+            ]
+          },
+          {
+            "domaine": "médecine",
+            "registre": "courant",
+            "definition": "Varicelle.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_021",
+    "mot": "aduwa",
+    "articles": [
+      {
+        "phonetique": "ádúwàà",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "aduwoyi"
+        ],
+        "sens": [
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Épineux (arbre) Balanites aegyptiaca.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_022",
+    "mot": "agaji",
+    "articles": [
+      {
+        "phonetique": "áágàjíí",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Aide ; secours ; appui.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [
+              "agazawa (fam.)"
+            ],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_023",
+    "mot": "agama",
+    "articles": [
+      {
+        "phonetique": "àgámàà",
+        "categorie": "nom féminin",
+        "etymologie": [
+          "a gama"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Collectivisation ; association ; unification.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Communautarisation.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_024",
+    "mot": "ahuwa",
+    "articles": [
+      {
+        "phonetique": "áhúwàà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Pardon ; excuse.",
+            "synonymes": [
+              "gafara"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": "droit",
+            "registre": "courant",
+            "definition": "Amnistie.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙungiyar ahuwa ta duniya",
+                "francais": "amnistie internationale"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Allègement.",
+            "synonymes": [
+              "sauƙi"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_025",
+    "mot": "aibu",
+    "articles": [
+      {
+        "phonetique": "áíbù",
+        "categorie": "nom masculin",
+        "variantes": [
+          "gaibu"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Faute ; dommage ; mal.",
+            "synonymes": [
+              "laihi"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_026",
+    "mot": "aifawa",
+    "articles": [
+      {
+        "phonetique": "áíhwààwáá",
+        "categorie": "verbe",
+        "variantes": [
+          "haifawa"
+        ],
+        "degre_verbal": {
+          "d6": "aihowa",
+          "d7": "aihuwa",
+          "reit_1": "aihe-aihe",
+          "reit_2": "ayayyafa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Accoucher.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗan sarmayi ne ta aifa",
+                "francais": "c'est un garçon qu'elle a eu"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_027",
+    "mot": "aikatawa",
+    "articles": [
+      {
+        "phonetique": "áíkàtááwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "aikacewa (tout travailler ; tout traiter)",
+          "d6": "aikatowa",
+          "d7": "aikatuwa",
+          "reit_1": "aikace-aikace",
+          "reit_2": "a'aikatawa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Travailler ; façonner ; fignoler ; traiter.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ya aikata mundayen nan da kyau",
+                "francais": "il (le forgeron) a bien travaillé les bracelets en question"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_028",
+    "mot": "aikawa",
+    "articles": [
+      {
+        "phonetique": "áíkààwáá",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d6": "aikowa",
+          "d7": "aikuwa",
+          "reit_1": "aike-aike",
+          "reit_2": "a'aikawa",
+          "reit_3": "aikayya"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Envoyer quelqu'un ou quelque chose.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "na aika mishi wannan littahin",
+                "francais": "je lui enverrai ce livre"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_029",
+    "mot": "aiki",
+    "articles": [
+      {
+        "phonetique": "áíkìì",
+        "categorie": "nom verbal masculin",
+        "pluriel": [
+          "ayyuka"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Travail ; activité (= ɗauya).",
+            "synonymes": [
+              "ɗauya"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "ɗauya"
+            ],
+            "exemples": [
+              {
+                "hausa": "wane aiki yake yi?",
+                "francais": "qu'est-ce qu'il fait comme travail ?"
+              }
+            ]
+          },
+          {
+            "domaine": "droit",
+            "registre": "courant",
+            "definition": "Devoir.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "aiki wajibi",
+                "francais": "devoir obligatoire"
+              },
+              {
+                "hausa": "cika aiki",
+                "francais": "accomplir son devoir"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Futilité.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "aikin banza (aikin kawai)",
+                "francais": "futilité"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Fonction.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "wannan kuɗin ba su aiki yanzu",
+                "francais": "on n'utilise plus cette monnaie"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_030",
+    "mot": "ido",
+    "articles": [
+      {
+        "phonetique": "ídòò",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "idanu",
+          "idanuwa"
+        ],
+        "variantes": [
+          "ijjiya"
+        ],
+        "sens": [
+          {
+            "domaine": "anatomie",
+            "registre": "courant",
+            "definition": "Œil.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Observer passivement.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "sa ido",
+                "francais": "observer passivement"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Source (= idon ruwa).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "idon ruwa",
+                "francais": "source"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Embarras du choix.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ruwon-ido",
+                "francais": "embarras du choix"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Aux yeux de tout le monde.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ido-ido",
+                "francais": "aux yeux de tout le monde"
+              }
+            ]
+          },
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Herbacée, Withania somnifera.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "idan-zakara",
+                "francais": "herbacée, Withania somnifera"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_031",
+    "mot": "ilimi",
+    "articles": [
+      {
+        "phonetique": "ílìmìì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Connaissance, savoir.",
+            "synonymes": [
+              "sani"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_032",
+    "mot": "imani",
+    "articles": [
+      {
+        "phonetique": "íímáánì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": "religion",
+            "registre": "courant",
+            "definition": "Foi.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "cikawa da imani",
+                "francais": "mourir avec la foi"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Sentiment humain.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ba ya da imani",
+                "francais": "il est inhumain"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Humanisme.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_033",
+    "mot": "uwa",
+    "articles": [
+      {
+        "phonetique": "úwáá",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "uwaye"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Mère.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "a) Madame ; patronne de la maison ; épouse (= uwar ɗaki) ; b) patronne, cheftaine, responsable (masc. uban gida).",
+            "synonymes": [
+              "uwar ɗaki"
+            ],
+            "antonymes": [
+              "uban gida"
+            ],
+            "renvois": [
+              "uwar ɗaki",
+              "uban gida"
+            ],
+            "exemples": [
+              {
+                "hausa": "uwar gida",
+                "francais": "madame ; patronne de la maison ; épouse ; cheftaine, responsable"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Frère / sœur.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗan uwa",
+                "francais": "frère"
+              },
+              {
+                "hausa": "ƴar uwa",
+                "francais": "sœur"
+              }
+            ]
+          },
+          {
+            "domaine": "économie",
+            "registre": "courant",
+            "definition": "Capital (= jari).",
+            "synonymes": [
+              "jari"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "jari"
+            ],
+            "exemples": [
+              {
+                "hausa": "uwar kuɗi",
+                "francais": "capital"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Lait maternel ; langue maternelle (= harshen mama).",
+            "synonymes": [
+              "harshen mama"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "harshen mama"
+            ],
+            "exemples": [
+              {
+                "hausa": "nonon uwa",
+                "francais": "lait maternel"
+              },
+              {
+                "hausa": "harshen uwa",
+                "francais": "langue maternelle"
+              }
+            ]
+          },
+          {
+            "domaine": "mythologie / religion traditionnelle",
+            "registre": "courant",
+            "definition": "Déesse protectrice des terres.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "uwar gona",
+                "francais": "déesse protectrice des terres"
+              }
+            ]
+          },
+          {
+            "domaine": "mythologie / religion traditionnelle",
+            "registre": "courant",
+            "definition": "Déesse protectrice de la brousse et de la forêt.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "uwar dawa",
+                "francais": "déesse protectrice de la brousse et de la forêt"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

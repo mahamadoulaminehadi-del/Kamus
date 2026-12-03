@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "m_034",
+    "mot": "ɓurguje",
+    "articles": [
+      {
+        "phonetique": "ɓúrgújèè",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ɓuraguzai"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Motte ou morceau (sable, sucre) susceptible de fondre ou de se désagréger sous l'action de l'eau.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_035",
+    "mot": "ɓurmamme",
+    "articles": [
+      {
+        "phonetique": "ɓùrmámméé",
+        "categorie": "adjectif",
+        "feminin": "ɓurmamma",
+        "pluriel": [
+          "ɓurmammi"
+        ],
+        "statif": "(a) ɓurme",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Troué, enfoncé, défoncé.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɓurmammen kwano",
+                "francais": "une tasse trouée"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_036",
+    "mot": "ɓurmawa",
+    "articles": [
+      {
+        "phonetique": "ɓúrmààwáá",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "ɓurmewa (être défoncé)",
+          "d5": "ɓurmar da",
+          "d6": "ɓurmowa",
+          "d7": "ɓurmuwa",
+          "reit_1": "ɓurme-ɓurme",
+          "reit_2": "ɓuɓɓurmewa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Introduire fortement le bout d'un objet (bâton par exemple) sur quelque chose.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ya ɓurma mishi yatsa ga ido",
+                "francais": "il lui a fortement introduit le doigt dans l'œil"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Défoncer, abîmer par enfoncement (un vase par exemple).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_037",
+    "mot": "ɓuskuce",
+    "articles": [
+      {
+        "phonetique": "ɓúskúcèè",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Morceau prélevé d'une partie plus grande.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_038",
+    "mot": "ɓuskutawa",
+    "articles": [
+      {
+        "phonetique": "ɓúskùtááwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "ɓuskucewa",
+          "d6": "ɓuskutowa",
+          "reit": "ɓuɓɓuskutawa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Casser, prélever un morceau d'un biscuit ou d'un gâteau.",
+            "synonymes": [
+              "ɓulgutawa"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_039",
+    "mot": "ɓushewa",
+    "articles": [
+      {
+        "phonetique": "ɓúshèèwáá",
+        "categorie": "verbe",
+        "variantes": [
+          "ɓishewa"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Déboucher ; finir par percer ou ouvrir un orifice.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɓushe rami",
+                "francais": "percer la partie de sol qui empêche à un terrier (ou un trou) de s'ouvrir à l'extérieur"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_040",
+    "mot": "ɓuya",
+    "articles": [
+      {
+        "phonetique": "ɓúúyáá",
+        "categorie": "nom verbal féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Action de se cacher.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "can ka samu wurin ɓuya",
+                "francais": "tu auras une place où te cacher là-bas"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_041",
+    "mot": "ɓugawa",
+    "articles": [
+      {
+        "phonetique": "ɓúgààwáá",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "ɓugewa (\"ƙwan ya ɓuge\" l'œuf s'est cassé)",
+          "d5": "ɓugar da",
+          "d6": "ɓugowa",
+          "d7": "ɓuguwa",
+          "reit_1": "ɓuge-ɓuge",
+          "reit_2": "ɓuɓɓugewa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Éclore.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Faire exploser, éclater, détonner, crépiter.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ina jin wani abu na ɓuga cikin wuta",
+                "francais": "j'entends quelque chose crépiter (ou détonner) dans le feu"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_042",
+    "mot": "ɗaiɗaya",
+    "articles": [
+      {
+        "phonetique": "ɗáìdááyàà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Herbe parfumée : Ocimum, Aeolanthus buettneri.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": "botanique",
+            "registre": "courant",
+            "definition": "Hyptis spicigera, Leucas martinicensis (Abr.).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗaiɗayar kare",
+                "francais": "Hyptis spicigera, Leucas martinicensis (Abr.)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_043",
+    "mot": "ɗaki",
+    "articles": [
+      {
+        "phonetique": "ɗáákìì",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ɗakuna"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Case, chambre.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗakin laka",
+                "francais": "une case en banco"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Laboratoire.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗakin bincike",
+                "francais": "laboratoire"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Épouse, femme.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "uwar ɗakin shi ce",
+                "francais": "c'est sa femme"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_044",
+    "mot": "ɗalibi",
+    "articles": [
+      {
+        "phonetique": "ɗáálìbíí",
+        "categorie": "nom masculin",
+        "feminin": "ɗaliba",
+        "pluriel": [
+          "ɗalibai"
+        ],
+        "sens": [
+          {
+            "domaine": "éducation",
+            "registre": "courant",
+            "definition": "Étudiant.",
+            "synonymes": [
+              "mannashi"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_045",
+    "mot": "ɗamara",
+    "articles": [
+      {
+        "phonetique": "ɗàmáràà",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "ɗamarori",
+          "ɗamaru"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Ceinture d'étoffe solide ou de cuir (cousue de talismans) portée par les guerriers.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Ceinture.",
+            "synonymes": [
+              "bawaji"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_046",
+    "mot": "ɗana",
+    "articles": [
+      {
+        "phonetique": "ɗánáá",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Équilibre.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "an cin ma ɗana",
+                "francais": "l'équilibre est atteint"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_047",
+    "mot": "ɗanawa",
+    "articles": [
+      {
+        "phonetique": "ɗáánààwáá",
+        "categorie": "verbe",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Essayer (un vélo, une flèche...).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ya tahi ya ɗana keken da ya gyara yanzu",
+                "francais": "il est allé essayer le vélo qu'il vient de réparer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_048",
+    "mot": "ɗanɗanawa",
+    "articles": [
+      {
+        "phonetique": "ɗándánáwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "d4": "ɗanɗenewa",
+          "d6": "ɗanɗanowa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Goûter.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Éprouver.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ɗanɗana ka ji in gishiri ya isa",
+                "francais": "goûte voir s'il y a assez de sel"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_049",
+    "mot": "ɗangosama",
+    "articles": [
+      {
+        "phonetique": "ɗàngóósámáá",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Du faux.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "wannan zancan, da jin shi ma ɗangosama ce",
+                "francais": "à entendre cette histoire, c'est du faux"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_050",
+    "mot": "ɗangwalewa",
+    "articles": [
+      {
+        "phonetique": "ɗángwàlééwàà",
+        "categorie": "verbe",
+        "variantes": [
+          "ɗingilewa"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Déboîter ; perdre l'équilibre et tomber.",
+            "synonymes": [
+              "gocewa"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "ɗingilewa"
+            ],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_051",
+    "mot": "ɗangyasawa",
+    "articles": [
+      {
+        "phonetique": "ɗángyàsááwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "reit": "ɗanɗangyasawa (essayer de se déplacer en boitant)"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Boiter.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_052",
+    "mot": "ɗani",
+    "articles": [
+      {
+        "phonetique": "ɗáánìì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Essai.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_053",
+    "mot": "ɗanya",
+    "articles": [
+      {
+        "phonetique": "ɗányáá",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": "médecine",
+            "registre": "courant",
+            "definition": "Jaunisse (= shawara).",
+            "synonymes": [
+              "shawara"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "shawara"
+            ],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_054",
+    "mot": "ƙagara",
+    "articles": [
+      {
+        "phonetique": "ƙààgáràà",
+        "categorie": "nom verbal féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Énervement, cri de colère.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙawai shi de ƙagara",
+                "francais": "il s'énerve vite"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Brûler d'impatience et le manifester.",
+            "synonymes": [
+              "ƙagauta"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Coléreux (= maƙagari).",
+            "synonymes": [
+              "maƙagari"
+            ],
+            "antonymes": [],
+            "renvois": [
+              "maƙagari"
+            ],
+            "exemples": [
+              {
+                "hausa": "mai ƙagara",
+                "francais": "coléreux"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_055",
+    "mot": "ƙagauta",
+    "articles": [
+      {
+        "phonetique": "ƙàgáútàà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Impatience ; lassement.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙagauta ya yi da jiran ka",
+                "francais": "il s'est lassé de t'attendre"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Être pressé de faire quelque chose.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ya ƙagauta da ya tahi gida",
+                "francais": "il est pressé de rentrer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_056",
+    "mot": "ƙagawa",
+    "articles": [
+      {
+        "phonetique": "ƙágààwáá",
+        "categorie": "verbe",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Appliquer rapidement et fortement (une piqûre par exemple) ; flanquer, afficher.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "an ƙaga mishi ankwa",
+                "francais": "on l'a menotté (du coup)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_057",
+    "mot": "ƙagewa",
+    "articles": [
+      {
+        "phonetique": "ƙágèèwáá",
+        "categorie": "verbe",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Avoir une crampe (mijirya) ; raidir de fatigue, de paralysie.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "hannu na ya ƙage da ruƙon ƙumshin nan",
+                "francais": "mon bras n'arrive plus à tenir ce colis"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_058",
+    "mot": "ƙaho",
+    "articles": [
+      {
+        "phonetique": "ƙàhóó",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ƙahuna",
+          "ƙahoni"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Corne.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙahon saniya",
+                "francais": "corne de vache"
+              }
+            ]
+          },
+          {
+            "domaine": "médecine traditionnelle",
+            "registre": "courant",
+            "definition": "Opération médicale réalisée par les barbiers (wanzammai), qui consiste à soutirer du sang à l'aide d'une corne taillée appliquée sur des parties précises du corps d'un patient.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "an yi ma Musa ƙaho",
+                "francais": "Musa a subi l'opération « ƙaho » en question"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_059",
+    "mot": "ƙa'ida",
+    "articles": [
+      {
+        "phonetique": "ƙáá'ídàà",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "ƙa'idoji",
+          "ƙa'idodi"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Loi, principe, règle.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_060",
+    "mot": "ƙamshi",
+    "articles": [
+      {
+        "phonetique": "ƙámshíí",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Bonne odeur, odeur parfumée.",
+            "synonymes": [],
+            "antonymes": [
+              "tsami"
+            ],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_061",
+    "mot": "ƙamus",
+    "articles": [
+      {
+        "phonetique": "ƙáámùs",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ƙamusoshi"
+        ],
+        "sens": [
+          {
+            "domaine": "lexicographie / linguistique",
+            "registre": "courant",
+            "definition": "Dictionnaire.",
+            "synonymes": [
+              "majinginin ƙalmomi"
+            ],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_062",
+    "mot": "ƙananta",
+    "articles": [
+      {
+        "phonetique": "ƙánántàà",
+        "categorie": "nom féminin",
+        "variantes": [
+          "ƙanƙanta",
+          "ƙanƙanci"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Petitesse.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Acte ou comportement dégradant.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Mauvaise action, dépréciée comme provenant d'une « petite personne » (ƙanƙanci).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_063",
+    "mot": "ƙandararre",
+    "articles": [
+      {
+        "phonetique": "ƙàndàrráréé",
+        "categorie": "adjectif",
+        "feminin": "ƙandararra",
+        "pluriel": [
+          "ƙandararru"
+        ],
+        "statif": "(a) ƙandare",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Qui s'est tordu en séchant.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_064",
+    "mot": "ƙandarewa",
+    "articles": [
+      {
+        "phonetique": "ƙándárèwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "reit_2": "ƙandandarewa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Se tordre en séchant.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Maigrir, tout en durcissant.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_065",
+    "mot": "ƙasa",
+    "articles": [
+      {
+        "phonetique": "ƙásáá",
+        "categorie": "nom féminin",
+        "pluriel": [
+          "ƙasashe"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "La terre (globe terrestre).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "kumbon har ya rabu da ƙasa, ya tartse",
+                "francais": "le satellite allait être sur orbite terrestre quand il a explosé"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Le sable.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "wannan miyar tana da ƙasa",
+                "francais": "il y a du sable dans cette soupe"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Territoire, pays, État.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙasar Sarkin Kwauna",
+                "francais": "le territoire relevant de l'autorité du Sarki de Kwauna"
+              },
+              {
+                "hausa": "ƙasar Maraɗi",
+                "francais": "l'État de Maradi"
+              }
+            ]
+          },
+          {
+            "domaine": "géographie",
+            "registre": "courant",
+            "definition": "Le Niger (pays).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙasar Nijar",
+                "francais": "le Niger (pays)"
+              }
+            ]
+          },
+          {
+            "domaine": "agriculture",
+            "registre": "courant",
+            "definition": "Terre de culture.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙasar noma",
+                "francais": "terre de culture"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phonetique": "ƙásà",
+        "categorie": "adverbe",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Par terre, en bas.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ga rigar ka can ƙasa",
+                "francais": "ta chemise est là par terre"
+              }
+            ]
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Moyennement bas ; à voix basse (sous forme rédupliquée « ƙasa-ƙasa »).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "rassan icce na ƙasa-ƙasa",
+                "francais": "les branches moyennement basses"
+              },
+              {
+                "hausa": "sadda kanka ƙasa-ƙasa",
+                "francais": "baisse un peu ta tête"
+              },
+              {
+                "hausa": "ku zanta ƙasa-ƙasa",
+                "francais": "parlez à voix basse"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_066",
+    "mot": "ƙaura",
+    "articles": [
+      {
+        "phonetique": "ƙáúràà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": "botanique / agriculture",
+            "registre": "courant",
+            "definition": "Variété de sorgho.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      },
+      {
+        "phonetique": "ƙáúráá",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ƙauraye"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Titre de chef de culture (ƙauran noma), de lutte (ƙauran kokowa) ou de guerre (ƙauran yaƙi).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "ƙauran noma",
+                "francais": "chef de culture"
+              },
+              {
+                "hausa": "ƙauran kokowa",
+                "francais": "chef de lutte"
+              },
+              {
+                "hausa": "ƙauran yaƙi",
+                "francais": "chef de guerre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "phonetique": "ƙáúráá",
+        "categorie": "nom verbal féminin",
+        "degre_verbal": {
+          "d6": "ƙauroƙa",
+          "reit_1": "ƙaurace-ƙaurace"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Migration (émigration / immigration).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "sun ƙaura daga nan sun koma Jamus",
+                "francais": "ils ont émigré en Allemagne"
+              },
+              {
+                "hausa": "tun bara suka ƙauro nan",
+                "francais": "c'est depuis l'année dernière qu'ils ont immigré ici"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_067",
+    "mot": "ƙanjamewa",
+    "articles": [
+      {
+        "phonetique": "ƙánjàmééwàà",
+        "categorie": "verbe",
+        "degre_verbal": {
+          "reit_2": "ƙanƙanjamewa"
+        },
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Maigrir ou dépérir complètement.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_068",
+    "mot": "ƙanƙancewa",
+    "articles": [
+      {
+        "phonetique": "ƙánƙàncééwàà",
+        "categorie": "verbe",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Se rapetisser.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [
+              "ƙanƙantawa, d4"
+            ],
+            "exemples": [
+              {
+                "hausa": "ya ƙanƙance mini",
+                "francais": "je le trouve plus petit qu'avant"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_069",
+    "mot": "ƙanƙanta",
+    "articles": [
+      {
+        "phonetique": "ƙánƙántàà",
+        "categorie": "nom féminin",
+        "variantes": [
+          "ƙaramta"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Petitesse.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "wannan shishiniyar ta yi ƙanƙanta",
+                "francais": "cette fourche est trop petite"
+              },
+              {
+                "hausa": "ku bar ganin ƙanƙanta, allura ƙarhe ce",
+                "francais": "ne voyez pas sa petitesse, l'aiguille est en fer (épithète)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_070",
+    "mot": "ƙari",
+    "articles": [
+      {
+        "phonetique": "ƙáárì",
+        "categorie": "nom masculin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Augmentation, surplus.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Addition.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [
+              "ƙarawa"
+            ],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Supplément.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "suna buƙatar ƙarin taimako",
+                "francais": "ils ont besoin d'une aide supplémentaire"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_071",
+    "mot": "ƙarmasa",
+    "articles": [
+      {
+        "phonetique": "ƙàrmásàà",
+        "categorie": "nom féminin",
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Dépérissement.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "État sec et étiré de certains corps (fruits, cadavres...).",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          },
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Assèchement.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_072",
+    "mot": "ƙarni",
+    "articles": [
+      {
+        "phonetique": "ƙárníí",
+        "categorie": "nom masculin",
+        "pluriel": [
+          "ƙarnaye"
+        ],
+        "sens": [
+          {
+            "domaine": null,
+            "registre": "courant",
+            "definition": "Siècle.",
+            "synonymes": [],
+            "antonymes": [],
+            "renvois": [],
+            "exemples": [
+              {
+                "hausa": "a ƙarni na 18",
+                "francais": "au 18e siècle"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+  <title>Kamus — Dictionnaire Hausa-Français en ligne</title>
+  <meta name="description" content=" Dictionnaire élémentaire hausa-français de Abdou Mijinguini (Édition numérique)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0F1329">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Ƙamus">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <style id="mobile-app-overrides">
+    html,
+    body {
+      overscroll-behavior-y: none;
+      touch-action: manipulation;
+    }
+
+    body {
+      padding-bottom: 76px;
+    }
+
+    header.site {
+      padding-top: max(12px, env(safe-area-inset-top));
+    }
+
+    .hero {
+      min-height: 100svh;
+      padding: 128px 0 54px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 15vw, 72px);
+    }
+
+    .hero .lede {
+      font-size: 16px;
+    }
+
+    .hero-cta .btn {
+      min-height: 48px;
+      justify-content: center;
+      flex: 1;
+    }
+
+    .stats .wrap {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat {
+      padding: 24px 18px;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    .demo-panel {
+      padding: 18px;
+      border-radius: 20px;
+    }
+
+    .search-row {
+      position: sticky;
+      top: 8px;
+      z-index: 5;
+      padding: 6px 6px 6px 14px;
+    }
+
+    #searchInput {
+      min-width: 0;
+      font-size: 19px;
+    }
+
+    .search-go {
+      min-height: 44px;
+      padding: 10px 14px;
+    }
+
+    .chips {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .chips::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      white-space: nowrap;
+      min-height: 40px;
+    }
+
+    .entry-card {
+      padding: 22px;
+    }
+
+    .entry-word {
+      font-size: 30px;
+    }
+
+    .entry-pos {
+      margin-left: 0;
+    }
+
+    .feat {
+      padding: 24px 20px;
+    }
+
+    .about-grid {
+      gap: 32px;
+    }
+
+    footer {
+      padding-bottom: 32px;
+    }
+
+    .mobile-tabbar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 100;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      background: rgba(15, 19, 41, .96);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(255, 255, 255, .12);
+    }
+
+    .mobile-tabbar a {
+      color: #AEB6D8;
+      text-decoration: none;
+      text-align: center;
+      font: 600 11px Inter, sans-serif;
+      padding: 7px 4px;
+      border-radius: 12px;
+    }
+
+    .mobile-tabbar a:active,
+    .mobile-tabbar a:hover {
+      background: rgba(232, 199, 124, .12);
+      color: #E8C77C;
+    }
+
+    .mobile-tabbar .ico {
+      display: block;
+      font-size: 20px;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .install-fab {
+      position: fixed;
+      right: 16px;
+      bottom: 92px;
+      z-index: 90;
+      display: none;
+      background: #CC9A44;
+      color: #0F1329;
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 16px;
+      font: 700 12px Inter, sans-serif;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    }
+
+    @media (min-width:761px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .mobile-tabbar {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 170px 0 110px;
+        display: block;
+      }
+
+      .install-fab {
+        display: none !important;
+      }
+    }
+  </style>
+
+  <style id="app-pages-nav">
+    /* ---------- Coquille d'application : une page plein écran à la fois ---------- */
+    html,
+    body.app-pages {
+      height: 100%;
+      overflow: hidden;
+      /* le document ne défile jamais : seule la page active défile, en interne */
+    }
+
+    html {
+      scroll-behavior: auto;
+    }
+
+    body.app-pages .hero,
+    body.app-pages #recherche,
+    body.app-pages footer {
+      display: none;
+    }
+
+    /* Chaque page occupe tout l'écran (inset:0) et gère son propre défilement :
+       l'entête et la barre du bas, qui sont en dehors de ces blocs, restent
+       parfaitement immobiles quel que soit le contenu. */
+    body.app-pages .hero.page-active,
+    body.app-pages #recherche.page-active,
+    body.app-pages footer.page-active {
+      display: block;
+      position: fixed;
+      inset: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      animation: pageFade .25s ease;
+    }
+
+    @keyframes pageFade {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Accueil : espace en bas pour ne jamais passer sous la barre d'onglets */
+    body.app-pages .hero.page-active {
+      padding-bottom: calc(90px + env(safe-area-inset-bottom));
+    }
+
+    /* Recherche : pas d'entête, contenu ancré en haut de l'écran (pas de centrage vertical) */
+    body.app-pages.page-is-recherche header.site {
+      display: none;
+    }
+
+    body.app-pages #recherche.page-active {
+      min-height: auto;
+      display: block;
+      padding-top: max(20px, env(safe-area-inset-top));
+      padding-bottom: calc(90px + env(safe-area-inset-bottom));
+    }
+
+    /* Footer : page autonome, espace en bas pour la barre d'onglets */
+    body.app-pages footer.page-active {
+      padding-bottom: calc(90px + env(safe-area-inset-bottom));
+    }
+
+    /* La barre du bas ne fait partie d'aucune page : elle reste fixe, sans exception */
+    body.app-pages .mobile-tabbar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 100;
+    }
+
+    body.app-pages .navlinks a.nav-active::after {
+      transform: scaleX(1);
+    }
+
+    body.app-pages .navlinks a.nav-active::after,
+    body.app-pages .mobile-tabbar a.nav-active {
+      background: rgba(232, 199, 124, .12);
+      color: var(--gold-light);
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header class="site" id="siteHeader">
+    <nav class="wrap">
+      <a href="#top" class="brand">Ƙamus <small>Hausa · Français</small></a>
+      <ul class="navlinks">
+        <li><a href="#recherche">Recherche</a></li>
+        <li><a href="#atouts">Atouts</a></li>
+        <li><a href="#projet">Le projet</a></li>
+      </ul>
+      <a href="#recherche" class="btn btn-gold" style="padding:10px 20px; font-size:13px;">Consulter</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-letters" aria-hidden="true">
+        <span style="--r:-8deg; top:8%; left:6%; font-size:120px;">ɓ</span>
+        <span style="--r:6deg; top:58%; left:2%; font-size:90px;">ƙ</span>
+        <span style="--r:-4deg; top:14%; right:6%; font-size:150px;">ɗ</span>
+        <span style="--r:10deg; top:66%; right:12%; font-size:100px;">ƴ</span>
+        <span style="--r:3deg; top:80%; left:38%; font-size:70px;">ƙ</span>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-badge">◆ &nbsp;Édition numérique du dictionnaire de Abdou Mijinguini</div>
+        <h1>Le hausa,<br><em>mot après mot</em>.</h1>
+        <!-- <p class="lede">Ƙamus rend consultable en quelques secondes ce que 752 pages imprimées mettaient de longues
+          minutes à livrer — dix mille entrées hausa-français, désormais reliées entre elles.</p> -->
+        <div class="hero-cta">
+          <a href="#recherche" class="btn btn-gold">Essayer la recherche</a>
+          <a href="#projet" class="btn btn-ghost">Découvrir le projet →</a>
+        </div>
+        
+      </div>
+    </section>    
+
+    <section class="demo" id="recherche" >
+      <div>
+        <div class="demo-panel reveal">
+          <div class="search-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input id="searchInput" type="text" placeholder="ruwa, gida, sannu…" autocomplete="off">
+            <button class="search-go" id="searchGo">Chercher</button>
+          </div>
+          <div class="chips" id="chips"></div>
+
+          <div class="entry-card" id="entryCard"></div>
+          <p class="demo-hint" id="demoHint"></p>
+        </div>
+      </div>
+    </section>
+
+      </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <div class="foot-brand">Ƙamus</div>
+          <small>Édition numérique du dictionnaire élémentaire hausa-français de Abdou Mijinguini — projet
+            universitaire, Niamey.</small>
+        </div>
+        <div class="foot-links">
+          <div class="foot-col">
+            <h4>Éditeur</h4>
+            <a href="mailto:mahamadoulaminehadi@gmail.com"> HADI ABDOU Mahamadoul Amine</a>
+            <a href="#projet">Université Abdou Moumouni</a>
+            <!-- <a href="#recherche">Recherche</a>
+            <a href="#atouts">Atouts</a>
+            <a href="#projet">Le projet</a> -->
+          </div>
+          <div class="foot-col">
+            <h4>Auteur</h4>
+            <a href="#projet">ABDOU Mijinguini</a>
+           
+          </div>
+          <div class="foot-col theme-settings">
+            <h4>Paramètres</h4>
+            <div class="theme-switch" role="group" aria-label="Thème de l'application">
+              <button type="button" class="theme-btn" data-theme-choice="auto">◐ Auto</button>
+              <button type="button" class="theme-btn" data-theme-choice="light">☀ Clair</button>
+              <button type="button" class="theme-btn" data-theme-choice="dark">☾ Sombre</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 — Projet Ƙamus</span>
+        <span>Niamey, Niger</span>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="./script/index.js"></script>
+  <script src="./script/app.js"></script>
+
+  <nav class="mobile-tabbar" aria-label="Navigation mobile">
+    <a href="#top"><span class="ico">⌂</span>Accueil</a>
+    <a href="#recherche"><span class="ico" id="ico">⌕</span>Recherche</a>
+    <a href="#projet"><span class="ico">◎</span>A propos</a>
+  </nav>
+  <button class="install-fab" id="installApp">Installer l'app</button>
+
+  <script>
+    
+    let deferredInstallPrompt = null;
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      const b = document.getElementById("installApp");
+      if (b) b.style.display = "block";
+    });
+    document.getElementById("installApp")?.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+      document.getElementById("installApp").style.display = "none";
+    });
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js"));
+    }
+  </script>
+
+  <script id="app-pages-router">
+    (function () {
+      var body = document.body;
+      var heroSection = document.querySelector("main .hero");
+      var rechercheSection = document.getElementById("recherche");
+      var footerSection = document.querySelector("footer");
+
+      var pages = {
+        accueil: heroSection,
+        recherche: rechercheSection,
+        footer: footerSection
+      };
+
+      function resolvePage(hash) {
+        if (hash === "#recherche") return "recherche";
+        if (hash === "#top" || hash === "" || hash === "#") return "accueil";
+        return "footer"; // #atouts, #projet, ou tout autre lien -> footer
+      }
+
+      function showPage(name) {
+        Object.keys(pages).forEach(function (key) {
+          var el = pages[key];
+          if (el) el.classList.remove("page-active");
+        });
+        var target = pages[name] || pages.accueil;
+        target.classList.add("page-active");
+
+        body.classList.toggle("page-is-recherche", name === "recherche");
+
+        document.querySelectorAll(".navlinks a, .mobile-tabbar a").forEach(function (a) {
+          a.classList.toggle("nav-active", resolvePage(a.getAttribute("href")) === name);
+        });
+
+        window.scrollTo(0, 0);
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var name = resolvePage(this.getAttribute("href"));
+          showPage(name);
+          if (history.replaceState) {
+            history.replaceState(null, "", this.getAttribute("href") === "#top" ? "#top" : this.getAttribute("href"));
+          }
+        });
+      });
+
+      body.classList.add("app-pages");
+      showPage(resolvePage(window.location.hash));
+    })();
+  </script>
+
+  <script id="app-theme-switch">
+    (function () {
+      var THEME_KEY = "kamus-theme";
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll(".theme-btn");
+
+      function applyTheme(choice) {
+        if (choice === "light" || choice === "dark") {
+          root.setAttribute("data-theme", choice);
+        } else {
+          root.removeAttribute("data-theme"); // "auto" -> suit le système
+          choice = "auto";
+        }
+        buttons.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-theme-choice") === choice);
+        });
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var choice = this.getAttribute("data-theme-choice");
+          localStorage.setItem(THEME_KEY, choice);
+          applyTheme(choice);
+        });
+      });
+
+      var saved = localStorage.getItem(THEME_KEY) || "auto";
+      applyTheme(saved);
+    })();
+  </script>
+</body>
+
+</html>
