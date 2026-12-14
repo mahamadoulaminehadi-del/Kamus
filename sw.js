@@ -1,4 +1,4 @@
-const CACHE = "kamus-mobile-v2";
+const CACHE = "kamus-mobile-v1";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./css/style.css", "./data/data1.json", "./data/data2.json", "./data/data3.json", "./script/app.js", "./script/index.js"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(keys =>
